@@ -1,0 +1,4 @@
+INFO: Login realizado
+ERROR: Falha no Login
+WARNING: Disco Cheio
+ERROR: Senha Incorreta
